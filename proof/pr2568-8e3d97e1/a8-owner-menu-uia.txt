@@ -1,0 +1,15 @@
+Window: 팝업 호스트
+ControlType.Pane | name=팝업 호스트 | id= | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Window | name=팝업 | id= | offscreen=True
+ControlType.Menu | name= | id= | offscreen=False
+ControlType.MenuItem | name=소유자 | id=WorkspaceOwnerProfile | offscreen=False
+ControlType.MenuItem | name=Gateway 없음 | id=WorkspaceOwnerGateway | offscreen=False
+ControlType.MenuItem | name=설정 | id=WorkspaceOwnerSettings | offscreen=False
+ControlType.MenuItem | name=장치 페어링 | id=WorkspaceOwnerPairDevice | offscreen=False
+ControlType.MenuItem | name=도움말 및 정보 | id=WorkspaceOwnerHelp | offscreen=False
+ControlType.Text | name=소유자 | id=TextBlock | offscreen=False
+ControlType.Text | name=Gateway 없음 | id=TextBlock | offscreen=False
+ControlType.Text | name=설정 | id=TextBlock | offscreen=False
+ControlType.Text | name=장치 페어링 | id=TextBlock | offscreen=False
+ControlType.Text | name=도움말 및 정보 | id=TextBlock | offscreen=False

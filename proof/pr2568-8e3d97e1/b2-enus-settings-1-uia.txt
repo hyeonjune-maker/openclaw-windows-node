@@ -1,0 +1,72 @@
+Window: Workspace
+ControlType.Window | name=Workspace | id= | offscreen=False
+ControlType.Pane | name=Non Client Input Sink Window | id= | offscreen=False
+ControlType.Pane | name=AppWindow Custom Title Bar | id= | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=Minimize | id=Minimize | offscreen=False
+ControlType.Button | name=Restore | id=Restore | offscreen=False
+ControlType.Button | name=Close | id=Close | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.TitleBar | name=Workspace | id=WorkspaceTitleBar | offscreen=False
+ControlType.Custom | name=Main navigation | id=NavView | offscreen=False
+ControlType.Button | name=Toggle navigation pane | id=SettingsTogglePane | offscreen=False
+ControlType.Button | name=Search… (Ctrl+E) | id=SettingsSearch | offscreen=False
+ControlType.Button | name=Back | id=SettingsBack | offscreen=False
+ControlType.Button | name=Forward | id=SettingsForward | offscreen=False
+ControlType.Window | name= | id=PaneRoot | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=Back to app | id=SettingsBackToApp | offscreen=False
+ControlType.Text | name=Settings | id=SettingsTitle | offscreen=False
+ControlType.Pane | name= | id=MenuItemsScrollViewer | offscreen=False
+ControlType.Button | name=Owner | id=SettingsOwner | offscreen=False
+ControlType.Button | name=Open Dashboard | id=SettingsDashboard | offscreen=False
+ControlType.Button | name=Inbox | id=SettingsNotifications | offscreen=False
+ControlType.Pane | name= | id=FooterItemsScrollViewer | offscreen=True
+ControlType.Text | name=Connection | id=ConnectionPageMarker | offscreen=False
+ControlType.Group | name=Gateway | id=StatusStrip | offscreen=False
+ControlType.Text | name=Add a gateway | id= | offscreen=False
+ControlType.StatusBar | name= | id=WelcomeLocalWslSetupCard | offscreen=False
+ControlType.Text | name=Or connect to an existing one: | id=WelcomeOrDivider | offscreen=False
+ControlType.Button | name=Add gateway via direct URL and token | id=LobbyDirectTile | offscreen=False
+ControlType.Button | name=Add gateway via setup code | id=LobbySetupCodeTile | offscreen=False
+ControlType.Text | name=Each method supports an optional SSH tunnel. | id= | offscreen=False
+ControlType.Text | name=Or look for one on your network. | id= | offscreen=False
+ControlType.Button | name=Scan for gateways | id=WelcomeScanAction | offscreen=False
+ControlType.Text | name=Back to app | id=BackToAppLabel | offscreen=False
+ControlType.Text | name=Esc | id=BackToAppKeyHintText | offscreen=False
+ControlType.Group | name=Main navigation | id=MenuItemsHost | offscreen=False
+ControlType.Text | name=Owner | id=OwnerName | offscreen=False
+ControlType.Group | name= | id=FooterMenuItemsHost | offscreen=True
+ControlType.Text | name=No gateway yet | id=StripHeadline | offscreen=False
+ControlType.Text | name=Add a gateway to get started. | id=StripSub | offscreen=False
+ControlType.Text | name=Informational icon | id=StandardIcon | offscreen=False
+ControlType.Text | name=Get started: install a local gateway | id=Title | offscreen=False
+ControlType.Text | name=The fastest way to start: sets up a WSL-hosted gateway on this PC and makes it the active connection. | id=Message | offscreen=False
+ControlType.Button | name=Install | id=WelcomeInstallLocalGateway | offscreen=False
+ControlType.Text | name=Direct | id= | offscreen=False
+ControlType.Text | name=URL + token | id= | offscreen=False
+ControlType.Text | name=Setup code | id= | offscreen=False
+ControlType.Text | name=Paste QR payload | id= | offscreen=False
+ControlType.Text | name=Scan | id=WelcomeScanButtonText | offscreen=False
+ControlType.Text | name=Gateway | id=HeaderText | offscreen=False
+ControlType.ListItem | name=Connection | id=SettingsNavConnection | offscreen=False
+ControlType.Text | name=Agents and Tools | id=HeaderText | offscreen=False
+ControlType.ListItem | name=Models | id= | offscreen=False
+ControlType.ListItem | name=Local AI | id= | offscreen=False
+ControlType.Text | name=This Computer | id=HeaderText | offscreen=False
+ControlType.ListItem | name=Voice & Audio | id= | offscreen=False
+ControlType.ListItem | name=Permissions | id= | offscreen=False
+ControlType.ListItem | name=Sandbox | id= | offscreen=False
+ControlType.Text | name=System | id=HeaderText | offscreen=False
+ControlType.ListItem | name=General | id=SettingsNavGeneral | offscreen=False
+ControlType.ListItem | name=Diagnostics | id=SettingsNavDiagnostics | offscreen=False
+ControlType.ListItem | name=About | id=SettingsNavAbout | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False

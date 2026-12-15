@@ -1,0 +1,43 @@
+Window: OpenClaw setup
+ControlType.Window | name=OpenClaw setup | id= | offscreen=False
+ControlType.Pane | name=Non Client Input Sink Window | id= | offscreen=False
+ControlType.Pane | name=AppWindow Custom Title Bar | id= | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=Minimize | id=Minimize | offscreen=False
+ControlType.Button | name=Maximize | id=Maximize | offscreen=False
+ControlType.Button | name=Close | id=Close | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Text | name=Hi. Let’s get you set up. | id=BubbleText | offscreen=False
+ControlType.Group | name=Step 1 of 4 | id=Timeline | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Text | name=OpenClaw setup | id=SetupTitleText | offscreen=False
+ControlType.Text | name=Meet your new sidekick. | id=WelcomeTitle | offscreen=False
+ControlType.Text | name=OpenClaw connects an AI assistant to the tools on your PC. You choose what it can do, and you can change that any time. | id=WelcomeDescription | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=Continue | id=ContinueButton | offscreen=False
+ControlType.Group | name=Choose your PC tools, current step | id=Step0 | offscreen=False
+ControlType.Group | name=Set up, not started | id=Step1 | offscreen=False
+ControlType.Group | name=Connect your AI, not started | id=Step2 | offscreen=False
+ControlType.Group | name=Start chatting, not started | id=Step3 | offscreen=False
+ControlType.Group | name=Let agents help on this PC | id=PcFeature | offscreen=False
+ControlType.Group | name=Keep your Gateway under your control | id=GatewayFeature | offscreen=False
+ControlType.Group | name=Chat with your AI | id=ChatFeature | offscreen=False
+ControlType.Text | name=Before you get started | id=SafetyTitle | offscreen=False
+ControlType.Text | name=AI agents are powerful, and giving them access to your PC carries risks. They can make mistakes, change or delete files, or expose private information. You can control and limit OpenClaw’s access to your PC. | id=SafetyText | offscreen=False
+ControlType.Hyperlink | name=Learn more about risks and safety | id=SafetyLink | offscreen=False
+ControlType.Text | name=Choose your PC tools | id=Label | offscreen=False
+ControlType.Text | name=Start with the access that suits you. | id=Detail | offscreen=False
+ControlType.Text | name=Set up | id=Label | offscreen=False
+ControlType.Text | name=OpenClaw installs. You can keep using your PC. | id=Detail | offscreen=True
+ControlType.Text | name=Connect your AI | id=Label | offscreen=False
+ControlType.Text | name=Use a provider or a model you choose. | id=Detail | offscreen=True
+ControlType.Text | name=Start chatting | id=Label | offscreen=False
+ControlType.Text | name=Open Chat and say hello. | id=Detail | offscreen=True
+ControlType.Text | name=Let agents help on this PC | id= | offscreen=False
+ControlType.Text | name=Choose which PC capabilities to enable. Windows permissions and execution approvals remain separate. | id= | offscreen=False
+ControlType.Text | name=Keep your Gateway under your control | id= | offscreen=False
+ControlType.Text | name=Run a private Gateway on this PC or connect to an existing one. | id= | offscreen=False
+ControlType.Text | name=Chat with your AI | id= | offscreen=False
+ControlType.Text | name=Use native Chat with an AI provider you choose. | id= | offscreen=False
+ControlType.Text | name=Learn more about risks and safety | id= | offscreen=False

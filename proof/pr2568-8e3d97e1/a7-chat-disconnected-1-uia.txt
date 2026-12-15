@@ -1,0 +1,38 @@
+Window: Workspace
+ControlType.Window | name=Workspace | id= | offscreen=False
+ControlType.Pane | name=Non Client Input Sink Window | id= | offscreen=False
+ControlType.Pane | name=AppWindow Custom Title Bar | id= | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=Minimize | id=Minimize | offscreen=False
+ControlType.Button | name=Restore | id=Restore | offscreen=False
+ControlType.Button | name=Close | id=Close | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.TitleBar | name=Workspace | id=WorkspaceTitleBar | offscreen=False
+ControlType.Custom | name= | id=WorkspaceNavigation | offscreen=False
+ControlType.Custom | name=사이드바 크기 조정 | id=WorkspaceSidebarSplitter | offscreen=False
+ControlType.Button | name=Toggle sidebar | id=WorkspaceTogglePane | offscreen=False
+ControlType.Window | name= | id=PaneRoot | offscreen=False
+ControlType.Text | name=채팅을 시작하려면 게이트웨이에 연결하세요 | id= | offscreen=False
+ControlType.Button | name=Open Connection | id= | offscreen=False
+ControlType.Button | name=뒤로 | id=WorkspaceBack | offscreen=False
+ControlType.Button | name=앞으로 | id=WorkspaceForward | offscreen=False
+ControlType.Button | name=검색… (Ctrl+E) | id=WorkspaceSearch | offscreen=False
+ControlType.ComboBox | name=Assistant | id=WorkspaceAssistantSelector | offscreen=False
+ControlType.Pane | name= | id=MenuItemsScrollViewer | offscreen=False
+ControlType.Button | name=소유자 | id=WorkspaceOwner | offscreen=False
+ControlType.Button | name=대시보드 열기 | id=WorkspaceDashboard | offscreen=False
+ControlType.Button | name=받은 편지함 | id=WorkspaceNotifications | offscreen=False
+ControlType.Pane | name= | id=FooterItemsScrollViewer | offscreen=True
+ControlType.Group | name= | id=MenuItemsHost | offscreen=False
+ControlType.Text | name=소유자 | id=OwnerName | offscreen=False
+ControlType.Group | name= | id=FooterMenuItemsHost | offscreen=True
+ControlType.ListItem | name=홈 | id=WorkspaceNavHome | offscreen=False
+ControlType.ListItem | name=대시보드 | id=WorkspacePinnedPage:dashboards | offscreen=False
+ControlType.Text | name=세션 | id= | offscreen=False
+ControlType.Button | name=New conversation | id=WorkspaceSessionsAdd | offscreen=False
+ControlType.Text | name=표시할 대화가 없습니다. | id=HeaderText | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Text | name=홈 | id=HomeLabel | offscreen=False
+ControlType.Button | name=페이지 사용자 지정 | id=WorkspacePagesCustomize | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Text | name=대시보드 | id= | offscreen=False

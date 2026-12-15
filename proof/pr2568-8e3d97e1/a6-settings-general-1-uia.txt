@@ -1,0 +1,122 @@
+Window: Workspace
+ControlType.Window | name=Workspace | id= | offscreen=False
+ControlType.Pane | name=Non Client Input Sink Window | id= | offscreen=False
+ControlType.Pane | name=AppWindow Custom Title Bar | id= | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=Minimize | id=Minimize | offscreen=False
+ControlType.Button | name=Restore | id=Restore | offscreen=False
+ControlType.Button | name=Close | id=Close | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.TitleBar | name=Workspace | id=WorkspaceTitleBar | offscreen=False
+ControlType.Custom | name=기본 탐색 | id=NavView | offscreen=False
+ControlType.Button | name=탐색 창 표시/숨기기 | id=SettingsTogglePane | offscreen=False
+ControlType.Button | name=검색… (Ctrl+E) | id=SettingsSearch | offscreen=False
+ControlType.Button | name=뒤로 | id=SettingsBack | offscreen=False
+ControlType.Button | name=앞으로 | id=SettingsForward | offscreen=False
+ControlType.Window | name= | id=PaneRoot | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=앱으로 돌아가기 | id=SettingsBackToApp | offscreen=False
+ControlType.Text | name=설정 | id=SettingsTitle | offscreen=False
+ControlType.Pane | name= | id=MenuItemsScrollViewer | offscreen=False
+ControlType.Button | name=소유자 | id=SettingsOwner | offscreen=False
+ControlType.Button | name=대시보드 열기 | id=SettingsDashboard | offscreen=False
+ControlType.Button | name=받은 편지함 | id=SettingsNotifications | offscreen=False
+ControlType.Pane | name= | id=FooterItemsScrollViewer | offscreen=True
+ControlType.Text | name=일반 | id=SettingsPageMarker | offscreen=False
+ControlType.Text | name=Windows 시작 시 실행 | id= | offscreen=False
+ControlType.Text | name=로그인 시 OpenClaw를 자동으로 실행합니다. | id= | offscreen=False
+ControlType.Button | name=Windows 시작 시 실행 | id=SettingsPageAutoStart | offscreen=False
+ControlType.Text | name=앱 테마 | id= | offscreen=False
+ControlType.Text | name=밝게, 어둡게 또는 Windows 설정 사용을 선택하세요. | id= | offscreen=False
+ControlType.ComboBox | name=앱 테마 | id=SettingsPageAppTheme | offscreen=False
+ControlType.Text | name=게이트웨이 테마 | id=GatewayThemeLabel | offscreen=False
+ControlType.Text | name=OpenClaw 대시보드 테마의 색상과 글꼴을 사용합니다. Windows 고대비 설정이 항상 우선 적용됩니다. | id= | offscreen=False
+ControlType.ComboBox | name=게이트웨이 테마 | id=SettingsPageGatewayTheme | offscreen=False
+ControlType.Text | name=게이트웨이 테마 따르기 | id=FollowGatewayThemeLabel | offscreen=False
+ControlType.Text | name=OpenClaw 대시보드에서 선택한 테마를 사용하고, 대시보드에서 변경하면 함께 업데이트합니다. | id= | offscreen=False
+ControlType.Button | name=게이트웨이 테마 따르기 | id=SettingsPageFollowGatewayTheme | offscreen=False
+ControlType.Text | name=Mica 배경 | id=UseMicaLabel | offscreen=False
+ControlType.Text | name=Windows 기본 테마에서 창 배경에 바탕 화면이 비치도록 합니다. 게이트웨이 테마는 항상 단색을 사용합니다. | id= | offscreen=False
+ControlType.Button | name=Mica 배경 | id=SettingsPageUseMica | offscreen=False
+ControlType.Text | name=배경 이미지 | id=BackgroundArtworkLabel | offscreen=False
+ControlType.Text | name=새 채팅과 대화의 배경에 테마 이미지를 표시합니다. 게이트웨이 테마를 따르는 경우 대시보드에서 선택한 설정이 사용됩니다. | id= | offscreen=False
+ControlType.ComboBox | name=배경 이미지 | id=SettingsPageBackgroundStyle | offscreen=False
+ControlType.Slider | name=배경 이미지 강도 | id=SettingsPageBackgroundVisibility | offscreen=False
+ControlType.Text | name=전역 단축키 | id= | offscreen=False
+ControlType.Text | name=전역 단축키를 사용합니다(음성: Ctrl+Alt+Shift+V, 설정: Ctrl+Alt+;). | id= | offscreen=False
+ControlType.Button | name=전역 단축키 | id=SettingsPageHotkey | offscreen=False
+ControlType.Text | name=게이트웨이 웹 채팅 인터페이스 사용 | id= | offscreen=False
+ControlType.Text | name=켜면 채팅에서 Windows 기본 UI 대신 게이트웨이의 웹 채팅을 사용합니다. | id= | offscreen=False
+ControlType.Button | name=게이트웨이 웹 채팅 인터페이스 사용 | id=SettingsPageUseLegacyWebChat | offscreen=False
+ControlType.Text | name=알림 | id= | offscreen=False
+ControlType.Group | name=알림 표시 | id=GeneralNotificationsCard | offscreen=False
+ControlType.Group | name=바탕 화면 랍스터 | id=SettingsPageDesktopCompanionExpander | offscreen=False
+ControlType.Text | name=채팅 | id= | offscreen=False
+ControlType.Text | name=도구 호출 및 사용량 표시 | id=ShowToolCallsLabel | offscreen=False
+ControlType.Text | name=대화 내에 도구 호출 및 토큰 사용량 세부 정보를 표시합니다. | id= | offscreen=False
+ControlType.Button | name=도구 호출 및 사용량 표시 | id=SettingsPageShowToolCalls | offscreen=False
+ControlType.Text | name=사고 과정 표시 | id=ShowThinkingLabel | offscreen=False
+ControlType.Text | name=어시스턴트가 제공한 추론 내용을 대화에 표시합니다. | id= | offscreen=False
+ControlType.Button | name=사고 과정 표시 | id=SettingsPageShowThinking | offscreen=False
+ControlType.Group | name= | id=SettingsPageChatLinksExternally | offscreen=False
+ControlType.Group | name= | id=SettingsPageChatLinkPreviews | offscreen=True
+ControlType.Text | name=로컬 게이트웨이 | id=LocalGatewaySectionHeader | offscreen=True
+ControlType.Text | name=로컬 게이트웨이 설치 또는 재구성 | id= | offscreen=True
+ControlType.Text | name=설정 마법사를 실행하여 앱이 관리하는 OpenClawGateway WSL 배포판을 설치하거나 기존 배포판의 공급자 및 모델을 다시 설정합니다. 기존 로컬 게이트웨이는 확인 후에만 교체됩니다. | id=LocalGatewaySetupDescriptionText | offscreen=True
+ControlType.Button | name=설정 마법사 열기 | id=OpenLocalGatewaySetupButton | offscreen=True
+ControlType.StatusBar | name= | id=MsixWarningBar | offscreen=True
+ControlType.Text | name=로컬 게이트웨이 제거 | id= | offscreen=True
+ControlType.Text | name=WSL 배포판(OpenClawGateway), 디스크 이미지, 자동 시작 항목을 제거하고 게이트웨이 자격 증명을 지웁니다. MCP 토큰은 유지됩니다. 온보딩은 초기화됩니다. | id=GatewayBodyText | offscreen=True
+ControlType.Button | name=제거 | id=RemoveLocalGatewayButton | offscreen=True
+ControlType.Group | name=고급 | id=SettingsPageAdvancedExpander | offscreen=True
+ControlType.ScrollBar | name=세로 | id=VerticalScrollBar | offscreen=True
+ControlType.Text | name=앱으로 돌아가기 | id=BackToAppLabel | offscreen=False
+ControlType.Text | name=Esc 키 | id=BackToAppKeyHintText | offscreen=False
+ControlType.Group | name=기본 탐색 | id=MenuItemsHost | offscreen=False
+ControlType.Text | name=소유자 | id=OwnerName | offscreen=False
+ControlType.Group | name= | id=FooterMenuItemsHost | offscreen=True
+ControlType.Text | name=배경 이미지 강도 | id= | offscreen=False
+ControlType.Button | name=알림 표시 | id= | offscreen=False
+ControlType.Button | name=바탕 화면 랍스터 | id= | offscreen=False
+ControlType.Text | name=기본 브라우저에서 링크 열기 | id= | offscreen=True
+ControlType.Text | name=채팅 링크를 측면 패널 대신 Companion 외부에서 엽니다. | id= | offscreen=True
+ControlType.Button | name=기본 브라우저에서 링크 열기 | id=SettingsPageOpenChatLinksExternally | offscreen=True
+ControlType.Text | name=마우스를 올리면 링크 미리보기 표시 | id= | offscreen=True
+ControlType.Text | name=채팅 링크에 마우스를 올리면 작은 미리보기를 불러와 표시합니다. | id= | offscreen=True
+ControlType.Button | name=마우스를 올리면 링크 미리보기 표시 | id=SettingsPageShowChatLinkPreviews | offscreen=True
+ControlType.Text | name=경고 아이콘 | id=StandardIcon | offscreen=True
+ControlType.Text | name=게이트웨이 정리 | id=Title | offscreen=True
+ControlType.Text | name=정책에서 허용하는 경우 Windows 설정에서 OpenClaw를 제거하면 관리되는 게이트웨이도 자동으로 제거됩니다. PowerShell 정책이 정리를 차단하면 앱을 제거하기 전에 여기서 WSL 게이트웨이를 제거하세요. Store 게이트웨이는 설치된 다른 Companion 버전에서 사용하지 않는 경우에만 Windows 설정 > 앱에서 제거하세요. 그렇지 않으면 게이트웨이가 남아 있을 수 있습니다. | id=Message | offscreen=True
+ControlType.Button | name=고급 | id= | offscreen=True
+ControlType.Text | name=게이트웨이 | id=HeaderText | offscreen=False
+ControlType.ListItem | name=연결 | id=SettingsNavConnection | offscreen=False
+ControlType.Text | name=에이전트 및 도구 | id=HeaderText | offscreen=False
+ControlType.ListItem | name=모델 | id= | offscreen=False
+ControlType.ListItem | name=로컬 AI | id= | offscreen=False
+ControlType.Text | name=이 컴퓨터 | id=HeaderText | offscreen=False
+ControlType.ListItem | name=음성 및 오디오 | id= | offscreen=False
+ControlType.ListItem | name=권한 | id= | offscreen=False
+ControlType.ListItem | name=샌드박스 | id= | offscreen=False
+ControlType.Text | name=시스템 | id=HeaderText | offscreen=False
+ControlType.ListItem | name=일반 | id=SettingsNavGeneral | offscreen=False
+ControlType.ListItem | name=진단 | id=SettingsNavDiagnostics | offscreen=False
+ControlType.ListItem | name=정보 | id=SettingsNavAbout | offscreen=False
+ControlType.Group | name= | id= | offscreen=False
+ControlType.Group | name= | id= | offscreen=False
+ControlType.Group | name= | id= | offscreen=True
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Text | name=알림 표시 | id= | offscreen=False
+ControlType.Text | name=아래에서 구독한 이벤트의 토스트 알림을 표시합니다. | id= | offscreen=False
+ControlType.Button | name=알림 표시 | id=SettingsPageNotifications | offscreen=False
+ControlType.Text | name=바탕 화면 랍스터 | id= | offscreen=False
+ControlType.Text | name=바탕 화면에 움직이는 랍스터를 표시합니다. OpenClaw가 백그라운드에 있어도 알림이 말풍선으로 표시됩니다. 드래그하여 이동하고 마우스 오른쪽 버튼을 클릭하여 옵션을 확인하세요. | id= | offscreen=False
+ControlType.Button | name=바탕 화면 랍스터 | id=SettingsPageDesktopCompanion | offscreen=False
+ControlType.Text | name=고급 | id= | offscreen=True
