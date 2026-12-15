@@ -1,0 +1,72 @@
+Window: Workspace
+ControlType.Window | name=Workspace | id= | offscreen=False
+ControlType.Pane | name=Non Client Input Sink Window | id= | offscreen=False
+ControlType.Pane | name=AppWindow Custom Title Bar | id= | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=Minimize | id=Minimize | offscreen=False
+ControlType.Button | name=Restore | id=Restore | offscreen=False
+ControlType.Button | name=Close | id=Close | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.TitleBar | name=Workspace | id=WorkspaceTitleBar | offscreen=False
+ControlType.Custom | name=기본 탐색 | id=NavView | offscreen=False
+ControlType.Button | name=탐색 창 표시/숨기기 | id=SettingsTogglePane | offscreen=False
+ControlType.Button | name=검색… (Ctrl+E) | id=SettingsSearch | offscreen=False
+ControlType.Button | name=뒤로 | id=SettingsBack | offscreen=False
+ControlType.Button | name=앞으로 | id=SettingsForward | offscreen=False
+ControlType.Window | name= | id=PaneRoot | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=앱으로 돌아가기 | id=SettingsBackToApp | offscreen=False
+ControlType.Text | name=설정 | id=SettingsTitle | offscreen=False
+ControlType.Pane | name= | id=MenuItemsScrollViewer | offscreen=False
+ControlType.Button | name=소유자 | id=SettingsOwner | offscreen=False
+ControlType.Button | name=대시보드 열기 | id=SettingsDashboard | offscreen=False
+ControlType.Button | name=받은 편지함 | id=SettingsNotifications | offscreen=False
+ControlType.Pane | name= | id=FooterItemsScrollViewer | offscreen=True
+ControlType.Text | name=연결 | id=ConnectionPageMarker | offscreen=False
+ControlType.Group | name=Gateway | id=StatusStrip | offscreen=False
+ControlType.Text | name=게이트웨이 추가 | id= | offscreen=False
+ControlType.StatusBar | name= | id=WelcomeLocalWslSetupCard | offscreen=False
+ControlType.Text | name=또는 기존 게이트웨이에 연결: | id=WelcomeOrDivider | offscreen=False
+ControlType.Button | name=Add gateway via direct URL and token | id=LobbyDirectTile | offscreen=False
+ControlType.Button | name=Add gateway via setup code | id=LobbySetupCodeTile | offscreen=False
+ControlType.Text | name=모든 연결 방식에서 SSH 터널을 선택적으로 사용할 수 있습니다. | id= | offscreen=False
+ControlType.Text | name=또는 네트워크에서 게이트웨이를 찾아보세요. | id= | offscreen=False
+ControlType.Button | name=Scan for gateways | id=WelcomeScanAction | offscreen=False
+ControlType.Text | name=앱으로 돌아가기 | id=BackToAppLabel | offscreen=False
+ControlType.Text | name=Esc 키 | id=BackToAppKeyHintText | offscreen=False
+ControlType.Group | name=기본 탐색 | id=MenuItemsHost | offscreen=False
+ControlType.Text | name=소유자 | id=OwnerName | offscreen=False
+ControlType.Group | name= | id=FooterMenuItemsHost | offscreen=True
+ControlType.Text | name=No gateway yet | id=StripHeadline | offscreen=False
+ControlType.Text | name=Add a gateway to get started. | id=StripSub | offscreen=False
+ControlType.Text | name=정보 아이콘 | id=StandardIcon | offscreen=False
+ControlType.Text | name=시작하기: 로컬 게이트웨이 설치 | id=Title | offscreen=False
+ControlType.Text | name=가장 빠른 시작 방법입니다. 이 PC에 WSL 기반 게이트웨이를 설정하고 활성 연결로 지정합니다. | id=Message | offscreen=False
+ControlType.Button | name=설치 | id=WelcomeInstallLocalGateway | offscreen=False
+ControlType.Text | name=직접 연결 | id= | offscreen=False
+ControlType.Text | name=URL + 토큰 | id= | offscreen=False
+ControlType.Text | name=설정 코드 | id= | offscreen=False
+ControlType.Text | name=QR 페이로드 붙여넣기 | id= | offscreen=False
+ControlType.Text | name=검색 | id=WelcomeScanButtonText | offscreen=False
+ControlType.Text | name=게이트웨이 | id=HeaderText | offscreen=False
+ControlType.ListItem | name=연결 | id=SettingsNavConnection | offscreen=False
+ControlType.Text | name=에이전트 및 도구 | id=HeaderText | offscreen=False
+ControlType.ListItem | name=모델 | id= | offscreen=False
+ControlType.ListItem | name=로컬 AI | id= | offscreen=False
+ControlType.Text | name=이 컴퓨터 | id=HeaderText | offscreen=False
+ControlType.ListItem | name=음성 및 오디오 | id= | offscreen=False
+ControlType.ListItem | name=권한 | id= | offscreen=False
+ControlType.ListItem | name=샌드박스 | id= | offscreen=False
+ControlType.Text | name=시스템 | id=HeaderText | offscreen=False
+ControlType.ListItem | name=일반 | id=SettingsNavGeneral | offscreen=False
+ControlType.ListItem | name=진단 | id=SettingsNavDiagnostics | offscreen=False
+ControlType.ListItem | name=정보 | id=SettingsNavAbout | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
