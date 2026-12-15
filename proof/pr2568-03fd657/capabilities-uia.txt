@@ -1,0 +1,60 @@
+Window: OpenClaw 설정 (pid=10388, no OPENCLAW_LANGUAGE, packaged loose-layout, capabilities page)
+ControlType.Window | name=OpenClaw 설정 | id= | offscreen=False
+ControlType.Pane | name=Non Client Input Sink Window | id= | offscreen=False
+ControlType.Pane | name=AppWindow Custom Title Bar | id= | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=Minimize | id=Minimize | offscreen=False
+ControlType.Button | name=Restore | id=Restore | offscreen=False
+ControlType.Button | name=Close | id=Close | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Text | name=제가 할 수 있는 일을 정해 주세요. | id=BubbleText | offscreen=False
+ControlType.Group | name=4단계 중 1단계 | id=Timeline | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Text | name=OpenClaw 설정 | id=SetupTitleText | offscreen=False
+ControlType.Text | name=어시스턴트가 어떤 기능을 사용할까요? | id=CapabilitiesTitle | offscreen=False
+ControlType.Text | name=나에게 맞는 기능 모음으로 시작하세요. 언제든 변경할 수 있습니다. | id=CapabilitiesIntro | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=뒤로 | id=BackButton | offscreen=False
+ControlType.Button | name=다음 | id=ContinueButton | offscreen=False
+ControlType.Group | name=PC 도구 선택 · 현재 단계 | id=Step0 | offscreen=False
+ControlType.Group | name=설치 · 시작 전 | id=Step1 | offscreen=False
+ControlType.Group | name=AI 연결 · 시작 전 | id=Step2 | offscreen=False
+ControlType.Group | name=채팅 시작 · 시작 전 | id=Step3 | offscreen=False
+ControlType.List | name=기능 프로필 | id=ProfileSelector | offscreen=False
+ControlType.Group | name=도구 개별 선택 | id=FineTuneExpander | offscreen=False
+ControlType.Text | name=연결 옵션 | id=ConnectionOptionsText | offscreen=False
+ControlType.Group | name=Node mode | id=NodeModeCard | offscreen=False
+ControlType.Group | name=로컬 MCP 서버 | id=McpCard | offscreen=False
+ControlType.Group | name=Ollama 공유 | id=OllamaCard | offscreen=False
+ControlType.Text | name=PC 도구 선택 | id=Label | offscreen=False
+ControlType.Text | name=나에게 맞는 접근 권한으로 시작하세요. | id=Detail | offscreen=False
+ControlType.Text | name=설치 | id=Label | offscreen=False
+ControlType.Text | name=OpenClaw를 설치합니다. PC는 계속 사용하셔도 됩니다. | id=Detail | offscreen=True
+ControlType.Text | name=AI 연결 | id=Label | offscreen=False
+ControlType.Text | name=원하는 제공업체나 모델을 사용하세요. | id=Detail | offscreen=True
+ControlType.Text | name=채팅 시작 | id=Label | offscreen=False
+ControlType.Text | name=채팅을 열고 인사해 보세요. | id=Detail | offscreen=True
+ControlType.ListItem | name=엄격: Canvas와 화면 캡처. 명령 실행은 꺼져 있습니다. | id=ReadOnlyChoice | offscreen=False
+ControlType.ListItem | name=균형 (권장): 명령, Canvas, 화면 캡처, 음성. | id=StandardChoice | offscreen=False
+ControlType.ListItem | name=개방: 카메라, 위치, 브라우저 제어를 포함한 8가지 기능 모두. | id=FullChoice | offscreen=False
+ControlType.Button | name=도구 개별 선택 | id= | offscreen=False
+ControlType.Text | name=Node mode | id= | offscreen=False
+ControlType.Text | name=연결된 Gateway를 통해 이 PC의 기능을 제공합니다. | id= | offscreen=False
+ControlType.Button | name=Node mode | id=NodeModeToggle | offscreen=False
+ControlType.Text | name=로컬 MCP 서버 | id= | offscreen=False
+ControlType.Text | name=Gateway 없이 로컬 MCP 클라이언트를 사용합니다. | id= | offscreen=False
+ControlType.Button | name=로컬 MCP 서버 | id=McpToggle | offscreen=False
+ControlType.Text | name=Ollama 공유 | id= | offscreen=False
+ControlType.Text | name=기존 Windows Ollama 서비스를 공유합니다. Local AI를 설치하거나 기능 프로필을 변경하지 않습니다. | id= | offscreen=False
+ControlType.Button | name=Ollama 공유 | id=OllamaToggle | offscreen=False
+ControlType.Text | name=엄격 | id=ReadOnlyTitle | offscreen=False
+ControlType.Text | name=Canvas와 화면 캡처. 명령 실행은 꺼져 있습니다. | id=ReadOnlyDescription | offscreen=False
+ControlType.Text | name=균형 | id=StandardTitle | offscreen=False
+ControlType.Text | name=권장 | id=Label | offscreen=False
+ControlType.Text | name=명령, Canvas, 화면 캡처, 음성. | id=StandardDescription | offscreen=False
+ControlType.Text | name=개방 | id=FullTitle | offscreen=False
+ControlType.Text | name=카메라, 위치, 브라우저 제어를 포함한 8가지 기능 모두. | id=FullDescription | offscreen=False
+ControlType.Group | name= | id= | offscreen=False
+ControlType.Text | name=도구 개별 선택 | id=FineTuneTitle | offscreen=False
+ControlType.Text | name=현재 켜짐: System tools, Canvas, Screen capture, Text-to-speech, Speech-to-text | id=SelectedSummary | offscreen=False
