@@ -1,0 +1,96 @@
+Window: OpenClaw 설정
+ControlType.Window | name=OpenClaw 설정 | id= | offscreen=False
+ControlType.Pane | name=Non Client Input Sink Window | id= | offscreen=False
+ControlType.Pane | name=AppWindow Custom Title Bar | id= | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=Minimize | id=Minimize | offscreen=False
+ControlType.Button | name=Restore | id=Restore | offscreen=False
+ControlType.Button | name=Close | id=Close | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Text | name=원하는 도구를 켜 주세요. | id=BubbleText | offscreen=False
+ControlType.Group | name=4단계 중 1단계 | id=Timeline | offscreen=False
+ControlType.Image | name= | id= | offscreen=False
+ControlType.Text | name=OpenClaw 설정 | id=SetupTitleText | offscreen=False
+ControlType.Text | name=어시스턴트가 어떤 기능을 사용할까요? | id=CapabilitiesTitle | offscreen=False
+ControlType.Text | name=나에게 맞는 기능 모음으로 시작하세요. 언제든 변경할 수 있습니다. | id=CapabilitiesIntro | offscreen=False
+ControlType.Pane | name= | id= | offscreen=False
+ControlType.Button | name=뒤로 | id=BackButton | offscreen=False
+ControlType.Button | name=다음 | id=ContinueButton | offscreen=False
+ControlType.Group | name=PC 도구 선택 · 현재 단계 | id=Step0 | offscreen=False
+ControlType.Group | name=설치 · 시작 전 | id=Step1 | offscreen=False
+ControlType.Group | name=AI 연결 · 시작 전 | id=Step2 | offscreen=False
+ControlType.Group | name=채팅 시작 · 시작 전 | id=Step3 | offscreen=False
+ControlType.List | name=기능 프로필 | id=ProfileSelector | offscreen=False
+ControlType.Group | name=도구 개별 선택 | id=FineTuneExpander | offscreen=False
+ControlType.Text | name=연결 옵션 | id=ConnectionOptionsText | offscreen=True
+ControlType.Group | name=Node mode | id=NodeModeCard | offscreen=True
+ControlType.Group | name=로컬 MCP 서버 | id=McpCard | offscreen=True
+ControlType.Group | name=Ollama 공유 | id=OllamaCard | offscreen=True
+ControlType.ScrollBar | name=세로 | id=VerticalScrollBar | offscreen=True
+ControlType.Text | name=PC 도구 선택 | id=Label | offscreen=False
+ControlType.Text | name=나에게 맞는 접근 권한으로 시작하세요. | id=Detail | offscreen=False
+ControlType.Text | name=설치 | id=Label | offscreen=False
+ControlType.Text | name=OpenClaw를 설치합니다. PC는 계속 사용하셔도 됩니다. | id=Detail | offscreen=True
+ControlType.Text | name=AI 연결 | id=Label | offscreen=False
+ControlType.Text | name=원하는 제공업체나 모델을 사용하세요. | id=Detail | offscreen=True
+ControlType.Text | name=채팅 시작 | id=Label | offscreen=False
+ControlType.Text | name=채팅을 열고 인사해 보세요. | id=Detail | offscreen=True
+ControlType.ListItem | name=엄격: Canvas와 화면 캡처. 명령 실행은 꺼져 있습니다. | id=ReadOnlyChoice | offscreen=False
+ControlType.ListItem | name=균형 (권장): 명령, Canvas, 화면 캡처, 음성. | id=StandardChoice | offscreen=False
+ControlType.ListItem | name=개방: 카메라, 위치, 브라우저 제어를 포함한 8가지 기능 모두. | id=FullChoice | offscreen=False
+ControlType.Button | name=도구 개별 선택 | id= | offscreen=False
+ControlType.Text | name=Node mode | id= | offscreen=True
+ControlType.Text | name=연결된 Gateway를 통해 이 PC의 기능을 제공합니다. | id= | offscreen=True
+ControlType.Button | name=Node mode | id=NodeModeToggle | offscreen=True
+ControlType.Text | name=로컬 MCP 서버 | id= | offscreen=True
+ControlType.Text | name=Gateway 없이 로컬 MCP 클라이언트를 사용합니다. | id= | offscreen=True
+ControlType.Button | name=로컬 MCP 서버 | id=McpToggle | offscreen=True
+ControlType.Text | name=Ollama 공유 | id= | offscreen=True
+ControlType.Text | name=기존 Windows Ollama 서비스를 공유합니다. Local AI를 설치하거나 기능 프로필을 변경하지 않습니다. | id= | offscreen=True
+ControlType.Button | name=Ollama 공유 | id=OllamaToggle | offscreen=True
+ControlType.Text | name=엄격 | id=ReadOnlyTitle | offscreen=False
+ControlType.Text | name=Canvas와 화면 캡처. 명령 실행은 꺼져 있습니다. | id=ReadOnlyDescription | offscreen=False
+ControlType.Text | name=균형 | id=StandardTitle | offscreen=False
+ControlType.Text | name=권장 | id=Label | offscreen=False
+ControlType.Text | name=명령, Canvas, 화면 캡처, 음성. | id=StandardDescription | offscreen=False
+ControlType.Text | name=개방 | id=FullTitle | offscreen=False
+ControlType.Text | name=카메라, 위치, 브라우저 제어를 포함한 8가지 기능 모두. | id=FullDescription | offscreen=False
+ControlType.Group | name= | id= | offscreen=False
+ControlType.Group | name=시스템 도구 | id= | offscreen=False
+ControlType.Group | name=캔버스 | id= | offscreen=False
+ControlType.Group | name=화면 캡처 | id= | offscreen=False
+ControlType.Group | name=카메라 | id= | offscreen=False
+ControlType.Group | name=위치 | id= | offscreen=False
+ControlType.Group | name=브라우저 제어 | id= | offscreen=False
+ControlType.Group | name=텍스트 음성 변환 | id= | offscreen=False
+ControlType.Group | name=음성 텍스트 변환 | id= | offscreen=False
+ControlType.Text | name=노드 서비스가 실행 중이면 기본 장치 정보와 상태는 항상 제공됩니다. 프로필에서 켜거나 끄는 항목이 아닙니다. | id=DeviceFixedText | offscreen=True
+ControlType.Text | name=실행 승인, 샌드박스 권한, 저장된 캡처 동의, MCP 토큰, 음성 구성은 계속 Companion 설정에서 관리합니다. | id=NativeSettingsText | offscreen=True
+ControlType.Text | name=도구 개별 선택 | id=FineTuneTitle | offscreen=False
+ControlType.Text | name=현재 켜짐: 시스템 도구, 캔버스, 화면 캡처, 텍스트 음성 변환, 음성 텍스트 변환 | id=SelectedSummary | offscreen=False
+ControlType.Text | name=시스템 도구 | id= | offscreen=False
+ControlType.Text | name=에이전트가 이 PC에서 셸 명령과 스크립트를 실행할 수 있습니다. 이 기능을 끄면 모든 명령 실행이 차단됩니다. | id= | offscreen=False
+ControlType.Button | name=시스템 도구 | id=SetupCapabilitySystem | offscreen=False
+ControlType.Text | name=캔버스 | id= | offscreen=False
+ControlType.Text | name=에이전트가 이 PC에서 호스팅되는 공유 캔버스를 렌더링하고 조작할 수 있습니다. | id= | offscreen=False
+ControlType.Button | name=캔버스 | id=SetupCapabilityCanvas | offscreen=False
+ControlType.Text | name=화면 캡처 | id= | offscreen=False
+ControlType.Text | name=에이전트가 이 PC의 스크린샷을 찍고 짧은 화면 녹화를 만들 수 있습니다. | id= | offscreen=False
+ControlType.Button | name=화면 캡처 | id=SetupCapabilityScreen | offscreen=False
+ControlType.Text | name=카메라 | id= | offscreen=False
+ControlType.Text | name=에이전트가 이 PC의 카메라로 사진과 짧은 동영상을 촬영할 수 있습니다. | id= | offscreen=False
+ControlType.Button | name=카메라 | id=SetupCapabilityCamera | offscreen=False
+ControlType.Text | name=위치 | id= | offscreen=False
+ControlType.Text | name=에이전트가 이 PC의 대략적인 위치를 확인할 수 있습니다. | id= | offscreen=False
+ControlType.Button | name=위치 | id=SetupCapabilityLocation | offscreen=False
+ControlType.Text | name=브라우저 제어 | id= | offscreen=False
+ControlType.Text | name=에이전트가 이 PC의 Chromium 브라우저를 제어해 페이지를 열고 클릭하고 내용을 읽을 수 있습니다.
+노드 모드와 준비된 Gateway가 필요합니다. 선택 사항은 유지됩니다. | id= | offscreen=False
+ControlType.Button | name=브라우저 제어 | id=SetupCapabilityBrowser | offscreen=False
+ControlType.Text | name=텍스트 음성 변환 | id= | offscreen=False
+ControlType.Text | name=에이전트가 이 PC의 스피커로 텍스트를 소리 내어 읽을 수 있습니다. | id= | offscreen=False
+ControlType.Button | name=텍스트 음성 변환 | id=SetupCapabilityTts | offscreen=False
+ControlType.Text | name=음성 텍스트 변환 | id= | offscreen=False
+ControlType.Text | name=에이전트가 마이크 오디오를 이 PC에서 직접 텍스트로 변환할 수 있습니다. 처음 사용하기 전에 음성 및 오디오 설정에서 음성 모델을 다운로드하세요. | id= | offscreen=True
+ControlType.Button | name=음성 텍스트 변환 | id=SetupCapabilityStt | offscreen=True
